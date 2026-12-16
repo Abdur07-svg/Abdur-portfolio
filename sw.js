@@ -8,7 +8,6 @@ const PRECACHE_ASSETS = [
   'chatbot/portfolio-data.js',
   'chatbot/chatbot.js',
   'images/chatbot-ghost.webp',
-  'images/chatbot-ghost.png',
   'images/chatbot.jpg',
   'images/ar-logo.svg',
   'images/ar-logo1.svg',

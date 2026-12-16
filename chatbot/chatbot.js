@@ -112,8 +112,7 @@
         >
           <span class="portfolio-chatbot-launcher-icon">
             <picture class="portfolio-chatbot-launcher-pic">
-              <source srcset="images/chatbot-ghost.webp" type="image/webp" />
-              <img src="images/chatbot-ghost.png" alt="Open Portfolio Assistant" class="portfolio-chatbot-launcher-img" />
+              <img src="images/chatbot-ghost.webp" alt="Open Portfolio Assistant" class="portfolio-chatbot-launcher-img" />
             </picture>
             ${ICONS.close}
           </span>
@@ -131,8 +130,7 @@
             <div class="portfolio-chatbot-header-left">
               <div class="portfolio-chatbot-avatar" aria-hidden="true">
                 <picture class="portfolio-chatbot-avatar-pic">
-                  <source srcset="images/chatbot-ghost.webp" type="image/webp" />
-                  <img src="images/chatbot-ghost.png" alt="Portfolio Assistant" class="portfolio-chatbot-avatar-img" />
+                  <img src="images/chatbot-ghost.webp" alt="Portfolio Assistant" class="portfolio-chatbot-avatar-img" />
                 </picture>
               </div>
               <div class="portfolio-chatbot-header-text">
@@ -292,8 +290,7 @@
       welcomeWrap.innerHTML = `
         <div class="portfolio-chatbot-welcome-icon" aria-hidden="true">
           <picture class="portfolio-chatbot-welcome-pic">
-            <source srcset="images/chatbot-ghost.webp" type="image/webp" />
-            <img src="images/chatbot-ghost.png" alt="" class="portfolio-chatbot-welcome-img" />
+            <img src="images/chatbot-ghost.webp" alt="" class="portfolio-chatbot-welcome-img" />
           </picture>
         </div>
         <h3 class="portfolio-chatbot-welcome-greeting">Hey there! 👋</h3>
@@ -2572,8 +2569,7 @@ e
             <div class="portfolio-chatbot-typing">
               <span class="portfolio-chatbot-typing-icon" aria-hidden="true">
                 <picture class="portfolio-chatbot-typing-ghost">
-                  <source srcset="images/chatbot-ghost.webp" type="image/webp" />
-                  <img src="images/chatbot-ghost.png" alt="" class="portfolio-chatbot-typing-ghost-img" />
+                  <img src="images/chatbot-ghost.webp" alt="" class="portfolio-chatbot-typing-ghost-img" />
                 </picture>
               </span>
               <span class="portfolio-chatbot-typing-label">Portfolio Assistant is typing</span>
